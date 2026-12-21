@@ -1,3 +1,38 @@
+@import url("tokens.css");
+
 body {
-    background-image: url('images/background.jpg');
+    background-color: var(--primary-background);
+    background-image: url("images/main_page/background_image.png");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.artists,
+.hobbyist-tools {
+    display: grid;
+    gap: var(--grid-gap);
+    padding: var(--content-padding);
+}
+
+.artists {
+    grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr));
+}
+
+.hobbyist-tools {
+    grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+}
+
+.artist-card,
+.hobbyist-tools-card {
+    min-width: 0;
+}
+
+.artists img,
+.hobbyist-tools img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
 }
