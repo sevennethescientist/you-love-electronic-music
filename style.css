@@ -8,6 +8,13 @@ body {
     background-attachment: fixed;
 }
 
+main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--grid-gap);
+    padding: var(--content-padding);
+}
+
 .artists,
 .hobbyist-tools {
     display: grid;
@@ -35,4 +42,56 @@ body {
     max-width: 100%;
     height: auto;
     object-fit: contain;
+}
+
+/* Marquee Header Styles 
+Marquee Header code provided by Ryan Mulligan @ https://ryanmulligan.dev/blog/css-marquee/
+Modified by Sevenne Singh
+*/
+
+.marquee-header {
+  background-color: #ffffff;
+  color: var(--brand-400);
+  overflow: hidden;
+  padding: 0.75rem 0;
+  width: 100%;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 1em;
+  border: 1px solid black;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: scroll-marquee 20s linear infinite;
+}
+
+/* Pause scrolling when a user hovers over the header */
+.marquee-header:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-group {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding-right: 2rem; /* Matches the gap for seamless spacing */
+  flex-shrink: 0;
+}
+
+@keyframes scroll-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Accessibility: Stop motion if the user prefers reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
 }

@@ -7,6 +7,31 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Marquee Header code provided by Ryan Mulligan @ https://ryanmulligan.dev/blog/css-marquee/ -->
+    <!-- Modified by Sevenne Singh -->
+    <header class="marquee-header">
+  <div class="marquee-track">
+    <!-- Primary Content -->
+    <div class="marquee-group">
+      <span>I HOPE YOU LOVE ELECTRONIC MUSIC!</span>
+      <span>•</span>
+      <span>I &lt;3 &lt;3 &lt;3 EDM!!!</span>
+      <span>•</span>
+      <span>DID YOU KNOW: MY FAVORITE ARTIST HERE IS NINAJIRACHI!</span>
+      <span>•</span>
+    </div>
+
+    <!-- Duplicated Content for Seamless Loop -->
+    <div class="marquee-group" aria-hidden="true">
+      <span>I HOPE YOU LOVE ELECTRONIC MUSIC!</span>
+      <span>•</span>
+      <span>I &lt;3 &lt;3 &lt;3 EDM!!!</span>
+      <span>•</span>
+      <span>DID YOU KNOW, MY FAVORITE ARTIST HERE IS NINAJIRACHI!</span>
+      <span>•</span>
+    </div>
+  </div>
+</header>
     <main>
          <section class="introduction">
             <h1>Artists</h1>
@@ -21,15 +46,23 @@
         <section class="artists">
             <div class="artist-card">
                  <img src="images/main_page/square/bassvictim_square.png" alt="Bass Victim">
+                 <h2> Bassvictim </h2>
+                 <p> Photo Source: <a href="#">Link</a> </p>
             </div>
             <div class="artist-card">
                  <img src="images/main_page/square/ninajirachi_square.png" alt="Ninajirachi">
+                 <h2> Ninajirachi </h2>
+                 <p> Photo Source: <a href="#">Link</a> </p>
             </div>
             <div class="artist-card">
                 <img src="images/main_page/square/machinegirl_square.png" alt="Machine Girl">
+                <h2> Machine Girl </h2>
+                <p> Photo Source: <a href="#">Link</a> </p>
             </div>
             <div class="artist-card">
                  <img src="images/main_page/square/underscores_square.png" alt="Bass Victim">
+                 <h2> Underscores </h2>
+                 <p> Photo Source: <a href="#">Link</a> </p>
             </div>
         </section>
     <section class="hobbyist-tools">
