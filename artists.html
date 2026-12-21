@@ -6,31 +6,51 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Artists</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="navstyles.css">
 </head>
 
 <body>
     <!-- Marquee Header code provided by Ryan Mulligan @ https://ryanmulligan.dev/blog/css-marquee/ -->
     <!-- Modified by Sevenne Singh -->
-    <header class="marquee-header">
-        <div class="marquee-track">
-            <!-- Primary Content -->
-            <div class="marquee-group">
-                <span>I HOPE YOU LOVE ELECTRONIC MUSIC!</span>
-                <span>•</span>
-                <span>I &lt;3 &lt;3 &lt;3 EDM!!!</span>
-                <span>•</span>
-                <span>DID YOU KNOW: MY FAVORITE ARTIST HERE IS NINAJIRACHI!</span>
-                <span>•</span>
+    <header>
+        <div class="navigation">
+            <div class="topbar">
+                <div class="site-title"><a href="index.html">NYC Landmarks</a></div>
+                <button type="button" class="menu-button" aria-controls="menu" aria-expanded="false" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
             </div>
 
-            <!-- Duplicated Content for Seamless Loop -->
-            <div class="marquee-group" aria-hidden="true">
-                <span>I HOPE YOU LOVE ELECTRONIC MUSIC!</span>
-                <span>•</span>
-                <span>I &lt;3 &lt;3 &lt;3 EDM!!!</span>
-                <span>•</span>
-                <span>DID YOU KNOW, MY FAVORITE ARTIST HERE IS NINAJIRACHI!</span>
-                <span>•</span>
+            <nav aria-label="Primary">
+                <ul id="menu" class="menu">
+                    <li><a href="index.html">Welcome</a></li>
+                    <li><a href="bassvictim.html">Bassvictim</a></li>
+                    <li><a href="ninajirachi.html">Ninajirachi</a></li>
+                    <li><a href="machinegirl.html">Machine Girl</a></li>
+                    <li><a href="underscores.html">Underscores</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="marquee-header">
+            <div class="marquee-track">
+                <!-- Primary Content -->
+                <div class="marquee-group">
+                    <span>I HOPE YOU LOVE ELECTRONIC MUSIC!</span>
+                    <span>•</span>
+                    <span>I &lt;3 &lt;3 &lt;3 EDM!!!</span>
+                    <span>•</span>
+                    <span>DID YOU KNOW: MY FAVORITE ARTIST HERE IS NINAJIRACHI!</span>
+                    <span>•</span>
+                </div>
+                <!-- Duplicated Content for Seamless Loop -->
+                <div class="marquee-group" aria-hidden="true">
+                    <span>I HOPE YOU LOVE ELECTRONIC MUSIC!</span>
+                    <span>•</span>
+                    <span>I &lt;3 &lt;3 &lt;3 EDM!!!</span>
+                    <span>•</span>
+                    <span>DID YOU KNOW, MY FAVORITE ARTIST HERE IS NINAJIRACHI!</span>
+                    <span>•</span>
+                </div>
             </div>
         </div>
     </header>
@@ -47,34 +67,50 @@
         </section>
         <section class="artists">
             <div class="artist-card">
-                <img src="images/main_page/square/bassvictim_square.png" alt="Bass Victim">
+                <a class="artist-card-link" href="bassvictim.html">
+                    <img src="images/main_page/square/bassvictim_square.png" alt="Bass Victim">
+                    <div class="artist-information">
+                        <h2> Bassvictim </h2>
+                        <p> EDM, Basspunk</p>
+                    </div>
+                </a>
                 <div class="artist-information">
-                    <h2> Bassvictim </h2>
-                    <p> EDM, Basspunk</p>
                     <p> Photo Source: <a href="#">Link</a> </p>
                 </div>
             </div>
             <div class="artist-card">
-                <img src="images/main_page/square/ninajirachi_square.png" alt="Ninajirachi">
+                <a class="artist-card-link" href="ninajirachi.html">
+                    <img src="images/main_page/square/ninajirachi_square.png" alt="Ninajirachi">
+                    <div class="artist-information">
+                        <h2> Ninajirachi </h2>
+                        <p>EDM, Electrohouse, Hyperpop</p>
+                    </div>
+                </a>
                 <div class="artist-information">
-                    <h2> Ninajirachi </h2>
-                    <p>EDM, Electrohouse, Hyperpop</p>
                     <p> Photo Source: <a href="#">Link</a> </p>
                 </div>
             </div>
             <div class="artist-card">
-                <img src="images/main_page/square/machinegirl_square.png" alt="Machine Girl">
+                <a class="artist-card-link" href="machinegirl.html">
+                    <img src="images/main_page/square/machinegirl_square.png" alt="Machine Girl">
+                    <div class="artist-information">
+                        <h2> Machine Girl </h2>
+                        <p> EDM, Breakcore, Digital Hardcore</p>
+                    </div>
+                </a>
                 <div class="artist-information">
-                    <h2> Machine Girl </h2>
-                    <p> EDM, Breakcore, Digital Hardcore</p>
                     <p> Photo Source: <a href="#">Link</a> </p>
                 </div>
             </div>
             <div class="artist-card">
-                <img src="images/main_page/square/underscores_square.png" alt="Underscores">
+                <a class="artist-card-link" href="underscores.html">
+                    <img src="images/main_page/square/underscores_square.png" alt="Underscores">
+                    <div class="artist-information">
+                        <h2> Underscores </h2>
+                        <p> EDM, Hyperpop</p>
+                    </div>
+                </a>
                 <div class="artist-information">
-                    <h2> Underscores </h2>
-                    <p> EDM, Hyperpop</p>
                     <p> Photo Source: <a href="#">Link</a> </p>
                 </div>
             </div>
@@ -90,14 +126,14 @@
             <div class="hobbyist-tools">
                 <div class="hobbyist-tools-card">
                     <img src="images/main_page/midi_keyboard.png" alt="MIDI Keyboard">
-                    <div class="hobbyist-description">
+                    <div class="tool-description">
                         <h2>MIDI Keyboard</h2>
                         <p>Example Text</p>
                     </div>
                 </div>
                 <div class="hobbyist-tools-card">
                     <img src="images/main_page/pad_controller.png" alt="PAD Controller">
-                    <div class="hobbyist-description">
+                    <div class="tool-description">
                         <h2>PAD Controller</h2>
                         <p>Example Text</p>
                     </div>

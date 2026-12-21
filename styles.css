@@ -1,6 +1,13 @@
 @import url("tokens.css");
 
 /* Global layout and typography */
+header {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    box-sizing: border-box;
+}
+
 body {
     background-color: var(--primary-background);
     background-image: url("images/main_page/background_image.png");
@@ -68,6 +75,19 @@ h2 {
     flex-direction: column;
     justify-content: flex-start;
     align-content: center;
+}
+
+.artist-card-link {
+    display: flex;
+    flex-direction: column;
+    gap: var(--grid-gap);
+    color: var(--primary-text);
+    text-decoration: none;
+}
+
+.artist-card-link:hover h2 {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
 }
 
 .artist-information {
