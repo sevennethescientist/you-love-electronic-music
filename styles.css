@@ -1,11 +1,14 @@
 @import url("tokens.css");
 
+/* Global layout and typography */
 body {
     background-color: var(--primary-background);
     background-image: url("images/main_page/background_image.png");
     background-position: center;
     background-size: cover;
     background-attachment: fixed;
+    overflow-wrap: break-word;
+    word-break: normal;
 }
 
 main {
@@ -13,6 +16,24 @@ main {
     flex-direction: column;
     gap: var(--grid-gap);
     padding: var(--content-padding);
+}
+
+h1 {
+    font-size: clamp(1.75rem, calc(1.25rem + 2.5vw), var(--text-size-3xl));
+}
+
+h2 {
+    font-size: clamp(1.4rem, calc(1rem + 2vw), var(--text-size-2xl));
+}
+
+/* Page sections and responsive grids */
+.introduction {
+    display: flex;
+    flex-direction: column;
+    gap: var(--grid-gap);
+    justify-items: center;
+    justify-content: center;
+    align-items: center;
 }
 
 .artists,
@@ -23,7 +44,43 @@ main {
 }
 
 .artists {
-    grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr));
+    grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 600px) {
+    .artists {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1281px) {
+    .artists {
+        grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr));
+    }
+}
+
+.artist-card {
+    gap: var(--grid-gap);
+    border: var(--border-width) var(--border-style) var(--border-color);
+    background-color: var(--primary-background);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-content: center;
+}
+
+.artist-information {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+}
+
+.artist-card img {
+    justify-self: flex-start;
 }
 
 .hobbyist-tools {
@@ -50,15 +107,16 @@ Modified by Sevenne Singh
 */
 
 .marquee-header {
-  background-color: #ffffff;
+  background-color: var(--primary-background);
   color: var(--brand-400);
+  font-family: var(--headings-family);
+  font-weight: var(--headings-weight);
   overflow: hidden;
-  padding: 0.75rem 0;
+  padding: var(--space-3) 0;
   width: 100%;
-  font-size: 0.875rem;
-  font-weight: 600;
+  font-size: var(--text-size-sm);
   letter-spacing: 1em;
-  border: 1px solid black;
+  border: var(--border-width) var(--border-style) var(--action);
 }
 
 .marquee-track {
@@ -75,8 +133,8 @@ Modified by Sevenne Singh
 .marquee-group {
   display: flex;
   align-items: center;
-  gap: 2rem;
-  padding-right: 2rem; /* Matches the gap for seamless spacing */
+  gap: var(--space-8);
+  padding-right: var(--space-8); /* Matches the gap for seamless spacing */
   flex-shrink: 0;
 }
 

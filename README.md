@@ -13,6 +13,6 @@ Requirements
 
 - Accessibility. Give informative images meaningful alt text and give media embeds clear labels or titles where appropriate. Check that text and background combinations, including navigation, links, and buttons, exceed 4.5:1 contrast. Main body text must reach at least 7:1.
 
-- HTML and CSS. Use valid semantic HTML and organized CSS with consistent selectors, naming, and spacing. Define global typography, color, and spacing variables in tokens.css and use them in style.css and other stylesheets as appropriate.
+- HTML and CSS. Use valid semantic HTML and organized CSS with consistent selectors, naming, and spacing. Define global typography, color, and spacing variables in tokens.css and use them in styles.css and other stylesheets as appropriate.
 
 - Responsive layout and navigation. Use media queries to make meaningful layout changes between mobile and desktop. Use fluid units and CSS Grid for the main page layout. Use Flexbox where it fits sections or components. Keep navigation consistent and easy to use at all screen sizes.
