@@ -1,5 +1,10 @@
 @import url("tokens.css");
 
+img 
+{
+    width: 100%;
+    height: auto;
+}
 /* Global layout and typography */
 header {
     display: flex;
@@ -23,6 +28,56 @@ main {
     flex-direction: column;
     gap: var(--grid-gap);
     padding: var(--content-padding);
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    gap: var(--grid-gap);
+    padding: var(--content-padding);
+}
+
+
+.artistpage-layout {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: var(--page-width);
+    margin-inline: auto;
+}
+
+.artistpage-information,
+.artistpage-discography {
+    display: flex;
+    flex-direction: column;
+    gap: var(--grid-gap);
+    min-width: 0;
+}
+
+.artistpage-figure {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    margin: 0;
+}
+
+.artistpage-image {
+    display: block;
+    width: 100%;
+    max-width: 22rem;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.artistpage-figure figcaption {
+    max-width: 60ch;
+}
+
+.artistpage-decor-image {
+    display: block;
+    width: 100%;
+    max-width: 16rem;
+    align-self: center;
 }
 
 h1 {
@@ -119,6 +174,13 @@ h2 {
     max-width: 100%;
     height: auto;
     object-fit: contain;
+}
+
+.spotify-embed {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    border: 0;
 }
 
 /* Marquee Header Styles 
