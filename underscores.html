@@ -4,10 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ninajirachi</title>
+    <title>Underscores</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="navstyles.css">
+    <link rel="stylesheet" href="glightbox-3.3.0/dist/css/glightbox.min.css">
     <script src="nav.js" defer></script>
+    <script src="glightbox-3.3.0/dist/js/glightbox.min.js" defer></script>
+    <script src="ninajirachi-lightbox.js" defer></script>
 </head>
 
 <body>
@@ -15,7 +18,7 @@
     <header>
         <div class="navigation">
             <div class="topbar">
-                <div class="site-title"><a href="index.html">NYC Landmarks</a></div>
+                <div class="site-title"><a href="index.html">I Luv Music!</a></div>
                 <button type="button" class="menu-button" aria-controls="menu" aria-expanded="false" aria-label="Menu">
                     <span></span><span></span><span></span>
                 </button>
@@ -57,24 +60,32 @@
 
     <main class="artistpage-layout">
         <section class="artistpage-discography">
-            <h1>Ninajirachi</h1>
-            <p> Ninajirachi is my favorite electronic music (specifically EDM artist) right now. Very inspired by her
-                girlEDM collaborative album & her "I love my computer" album. She puts an emphasis on uplifting women in
-                the EDM community. </p>
-            <iframe class="spotify-embed" src="https://open.spotify.com/embed/artist/3MekbRujJg5VZThubOlrkR"
+            <h1>Underscores</h1>
+            <p> Underscores has such a unique sound. I think she's the most "pop-y" producer here. She has produced a
+                blend of genres, but I've been loving her recent EDM inlfuence in her music. Her hair is so fab, too!
+            </p>
+            <iframe class="spotify-embed"
+                src="https://open.spotify.com/embed/artist/7HfUJxeVTgrvhk0eWHFzV7?utm_source=generator&si=85d41471394a4ee3"
                 title="Ninajirachi on Spotify" width="100%" height="352" loading="lazy"
                 allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen>
             </iframe>
-            <img src="images/ninajirachi/decor/nina_computer.png" class="artistpage-decor-image">
+            <img src="images/underscores/decor/headphones.png" class="artistpage-decor-image">
         </section>
         <section class="artistpage-information">
             <figure class="artistpage-figure">
-                <img src="images/main_page/square/ninajirachi_square.png" alt="Ninajirachi" class="artistpage-image">
-                <figcaption> Nina Jo Wilson (born 10 August 1999), better known by her stage name, Ninajirachi, is an
-                    Australian electronic music producer and DJ from Central Coast, New South Wales. Her stage name is a
-                    combination of her first name and Jirachi, a Pokémon.[1][2] Her 2025 debut album, I Love My
-                    Computer, received critical acclaim and propelled her to international recognition. Source: <a
-                        href="https://en.wikipedia.org/wiki/Ninajirachi" target="_blank">Wikipedia</a></figcaption>
+                <a class="artistpage-image-link glightbox" href="images/underscores/underscores_los_angeles_15_april_2026.jpg"
+                    data-description="Underscores performing in 2026. Photo by Jaylin W.">
+                    <!-- !!!! THE CAPTION FOR LIGHTBOX IS HERE!!!-->
+                    <img src="images/main_page/square/underscores_square.png" alt="View a larger photo of Underscores"
+                        class="artistpage-image">
+                </a>
+                <figcaption> April Harper Grey and performing as Underscores (stylized in all-lowercase), is an American
+                    singer-songwriter and producer. Born in San Francisco, California, Grey began releasing dubstep
+                    music on SoundCloud at the age of 13. After releasing three EPs from 2018 to 2020 that incorporated
+                    other genres such as jazz and future bass, she rose to prominence with her hyperpop and
+                    rock-influenced debut album Fishmonger in early 2021. She released its companion EP and opened for
+                    100 Gecs on tour later that year. Source: <a href="https://en.wikipedia.org/wiki/Underscores_(musician)"
+                        target="_blank">Wikipedia</a></figcaption>
             </figure>
         </section>
     </main>
