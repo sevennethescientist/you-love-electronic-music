@@ -1,14 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Underscores</title>
+    <title>Ninajirachi</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="navstyles.css">
+    <script src="nav.js" defer></script>
 </head>
+
 <body>
-    <header></header>
-    <main></main>
-    <footer></footer>
+    <!-- Copy over after nav is debugged  -->
+    <header>
+        <div class="navigation">
+            <div class="topbar">
+                <div class="site-title"><a href="index.html">NYC Landmarks</a></div>
+                <button type="button" class="menu-button" aria-controls="menu" aria-expanded="false" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+
+            <nav aria-label="Primary">
+                <ul id="menu" class="menu">
+                    <li><a href="index.html">Welcome</a></li>
+                    <li><a href="bassvictim.html">Bassvictim</a></li>
+                    <li><a href="ninajirachi.html">Ninajirachi</a></li>
+                    <li><a href="machinegirl.html">Machine Girl</a></li>
+                    <li><a href="underscores.html">Underscores</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="marquee-header">
+            <div class="marquee-track">
+                <!-- Primary Content -->
+                <div class="marquee-group">
+                    <span>I HOPE YOU LOVE ELECTRONIC MUSIC!</span>
+                    <span>•</span>
+                    <span>I &lt;3 &lt;3 &lt;3 EDM!!!</span>
+                    <span>•</span>
+                    <span>DID YOU KNOW: MY FAVORITE ARTIST HERE IS NINAJIRACHI!</span>
+                    <span>•</span>
+                </div>
+                <!-- Duplicated Content for Seamless Loop -->
+                <div class="marquee-group" aria-hidden="true">
+                    <span>I HOPE YOU LOVE ELECTRONIC MUSIC!</span>
+                    <span>•</span>
+                    <span>I &lt;3 &lt;3 &lt;3 EDM!!!</span>
+                    <span>•</span>
+                    <span>DID YOU KNOW, MY FAVORITE ARTIST HERE IS NINAJIRACHI!</span>
+                    <span>•</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="artistpage-layout">
+        <section class="artistpage-discography">
+            <h1>Ninajirachi</h1>
+            <p> Ninajirachi is my favorite electronic music (specifically EDM artist) right now. Very inspired by her
+                girlEDM collaborative album & her "I love my computer" album. She puts an emphasis on uplifting women in
+                the EDM community. </p>
+            <iframe class="spotify-embed" src="https://open.spotify.com/embed/artist/3MekbRujJg5VZThubOlrkR"
+                title="Ninajirachi on Spotify" width="100%" height="352" loading="lazy"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen>
+            </iframe>
+            <img src="images/ninajirachi/decor/nina_computer.png" class="artistpage-decor-image">
+        </section>
+        <section class="artistpage-information">
+            <figure class="artistpage-figure">
+                <img src="images/main_page/square/ninajirachi_square.png" alt="Ninajirachi" class="artistpage-image">
+                <figcaption> Nina Jo Wilson (born 10 August 1999), better known by her stage name, Ninajirachi, is an
+                    Australian electronic music producer and DJ from Central Coast, New South Wales. Her stage name is a
+                    combination of her first name and Jirachi, a Pokémon.[1][2] Her 2025 debut album, I Love My
+                    Computer, received critical acclaim and propelled her to international recognition. Source: <a
+                        href="https://en.wikipedia.org/wiki/Ninajirachi" target="_blank">Wikipedia</a></figcaption>
+            </figure>
+        </section>
+    </main>
+    <footer>
+        <p> Site by Sevenne Singh</p>
+    </footer>
 </body>
+
 </html>
