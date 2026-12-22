@@ -28,6 +28,7 @@ main {
     flex-direction: column;
     gap: var(--grid-gap);
     padding: var(--content-padding);
+    justify-items: center;
 }
 
 footer {
@@ -37,13 +38,63 @@ footer {
     padding: var(--content-padding);
 }
 
-
-.artistpage-layout {
+/* LANDING PAGE */
+.landing-main {
     display: flex;
     flex-direction: column;
-    width: 100%;
+    gap: var(--grid-gap);
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    min-height: 100svh;
+}
+
+
+.action-button {
+    align-self: center;
+    width: fit-content;
+    max-width: 100%;
+    padding: var(--space-3) var(--space-6);
+    background: var(--action);
+    color: var(--accent-100);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.action-button a {
+    color: var(--accent-100);
+    text-decoration: none;
+}
+
+.action-button:hover {
+    background: var(--action-hover);
+    color: var(--accent-100)
+}
+
+
+.artistpage-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5em;
+    width: 95%;
     max-width: var(--page-width);
     margin-inline: auto;
+}
+
+@media (min-width: 768px) {
+    .artistpage-layout {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+        align-items: start;
+    }
+}
+
+.artistpage-information {
+    display: flex;
+    flex-direction: column;
+    gap: var(--grid-gap);
+    min-width: 0;
 }
 
 .artistpage-information,
@@ -58,13 +109,14 @@ footer {
     display: flex;
     flex-direction: column;
     gap: var(--space-4);
+    width: 100%;
     margin: 0;
 }
 
 .artistpage-image {
     display: block;
     width: 100%;
-    max-width: 22rem;
+    max-width: 32rem;
     aspect-ratio: 1;
     object-fit: cover;
 }
@@ -81,7 +133,7 @@ footer {
 }
 
 h1 {
-    font-size: clamp(1.75rem, calc(1.25rem + 2.5vw), var(--text-size-3xl));
+    /* font-size: clamp(1.75rem, calc(1.25rem + 2.5vw), var(--text-size-3xl)); */
 }
 
 h2 {
@@ -109,15 +161,24 @@ h2 {
     grid-template-columns: minmax(0, 1fr);
 }
 
+/* Tablets and Larger Screens */
 @media (min-width: 600px) {
     .artists {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
+/* Desktops */
 @media (min-width: 1281px) {
     .artists {
         grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr));
+    }
+
+    .artistspage-layout {
+        display: grid;
+        width: 80%;
+        grid-template-columns: 1fr 1fr;
+        /* grid-template-rows: auto; */
     }
 }
 
