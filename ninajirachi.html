@@ -7,7 +7,10 @@
     <title>Ninajirachi</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="navstyles.css">
+    <link rel="stylesheet" href="glightbox-3.3.0/dist/css/glightbox.min.css">
     <script src="nav.js" defer></script>
+    <script src="glightbox-3.3.0/dist/js/glightbox.min.js" defer></script>
+    <script src="ninajirachi-lightbox.js" defer></script>
 </head>
 
 <body>
@@ -69,7 +72,12 @@
         </section>
         <section class="artistpage-information">
             <figure class="artistpage-figure">
-                <img src="images/main_page/square/ninajirachi_square.png" alt="Ninajirachi" class="artistpage-image">
+                <a class="artistpage-image-link glightbox"
+                    href="images/ninajirachi/ninajirachi_london_2026.png"
+                    data-description="Ninajirachi performing live. Photo by Reubenreu."> <!-- !!!! THE CAPTION FOR LIGHTBOX IS HERE!!!-->
+                    <img src="images/main_page/square/ninajirachi_square.png" alt="View a larger photo of Ninajirachi"
+                        class="artistpage-image">
+                </a>
                 <figcaption> Nina Jo Wilson (born 10 August 1999), better known by her stage name, Ninajirachi, is an
                     Australian electronic music producer and DJ from Central Coast, New South Wales. Her stage name is a
                     combination of her first name and Jirachi, a Pokémon.[1][2] Her 2025 debut album, I Love My

@@ -129,6 +129,12 @@ figcaption {
     object-fit: cover;
 }
 
+.artistpage-image-link {
+    display: block;
+    width: 100%;
+    max-width: 32rem;
+}
+
 .artistpage-figure figcaption {
     max-width: 60ch;
 }
