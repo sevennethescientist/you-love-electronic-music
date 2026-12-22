@@ -1,6 +1,9 @@
 # you_love_electronic_music
 Final project for MMP240.
 
+
+# In case the website link is wrong, there is a perma link in bio. 
+
 Requirements
 ------------
 - Pages and content. Build at least four pages, including a page about you or the project. Use content that fits your topic and target audience.
