@@ -310,3 +310,23 @@ Modified by Sevenne Singh
     animation: none;
   }
 }
+
+.videoWrapper {
+  position: relative;
+  /* padding-top: 25px; */
+  height: 0;
+  clear: both;
+}
+
+.videoWrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.videoWrapper.ratio-16-9 {
+  padding-bottom: 56.25%;
+  /* 9 ÷ 16 = .5625 which is 56.25% */
+}
